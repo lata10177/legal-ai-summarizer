@@ -16,5 +16,7 @@ Managed tokenization and truncation for long legal texts
 
 note :
  datasets : kaggle (BillSum)
+
  software tools :Transformers library 
+
  ai : BART (Bidirectional and Auto-Regressive Transformers) 
